@@ -802,84 +802,6 @@ search | web前段开发工程师 | 码农
       </tags>
   </entry>
   <entry>
-    <title>GD&amp;T Symbols and Guidelines Cheat Sheet</title>
-    <url>/2021/12/16/GD&amp;T%20Symbols%20and%20Guidelines%20Cheat%20Sheet/</url>
-    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h3 id="STANDARD-ASME-Y14-5-2018"><a href="#STANDARD-ASME-Y14-5-2018" class="headerlink" title="STANDARD: ASME Y14.5-2018"></a>STANDARD: ASME Y14.5-2018</h3><h4 id="GEOMETRIC-CHARACTERISTIC-SYMBOLS（14-Symbols）"><a href="#GEOMETRIC-CHARACTERISTIC-SYMBOLS（14-Symbols）" class="headerlink" title="GEOMETRIC CHARACTERISTIC SYMBOLS（14 Symbols）"></a>GEOMETRIC CHARACTERISTIC SYMBOLS（14 Symbols）</h4><p><strong>1) FORM（No Datum）</strong></p>
-<ul>
-<li><strong>Straightness —— 直线度</strong><br>Symbol: —<br>Meaning: Element lies between two parallel lines.<br>Zone: 2 parallel lines.</li>
-<li><strong>Flatness —— 平面度</strong><br>Symbol: ▭<br>Meaning: Surface between two parallel planes.<br>Zone: 2 parallel planes.</li>
-<li><strong>Circularity (Roundness) —— 圆度</strong><br>Symbol: ◯<br>Meaning: Cross-section between two concentric circles.<br>Zone: 2 concentric circles.</li>
-<li><strong>Cylindricity —— 圆柱度</strong><br>Symbol: ⌭<br>Meaning: Entire cylinder between two concentric cylinders.<br>Zone: 2 concentric cylinders.<br><strong>2) PROFILE（Datum optional）</strong></li>
-<li><strong>Profile of a Line —— 线轮廓度</strong><br>Symbol: ⌒<br>Meaning: Each line element within tolerance band.<br>Zone: Band along true profile.</li>
-<li><strong>Profile of a Surface —— 面轮廓度</strong><br>Symbol: ⌓<br>Meaning: Entire surface within tolerance band.<br>Zone: 3D band around true profile.<br><strong>3) ORIENTATION（Require Datum）</strong></li>
-<li><strong>Parallelism —— 平行度</strong><br>Symbol: ||<br>Meaning: Parallel to datum plane&#x2F;axis.<br>Zone: 2 parallel planes &#x2F; cylinder.</li>
-<li><strong>Perpendicularity —— 垂直度</strong><br>Symbol: ⊥<br>Meaning: 90° to datum plane&#x2F;axis.<br>Zone: 2 parallel planes &#x2F; cylinder.</li>
-<li><strong>Angularity —— 倾斜度</strong><br>Symbol: ∠<br>Meaning: At specified basic angle to datum.<br>Zone: 2 parallel planes at basic angle.<br><strong>4) LOCATION（Require Datum）</strong></li>
-<li><strong>Position —— 位置度（最常用）</strong><br>Symbol: ⊕<br>Meaning: Center&#x2F;axis location relative to datums.<br>Zone: Cylinder (usually ⌀tolerance).</li>
-<li><strong>Concentricity —— 同轴度</strong><br>Symbol: ◎<br>Meaning: Median points coaxial with datum axis.<br>Zone: Cylinder about datum axis.</li>
-<li><strong>Symmetry —— 对称度</strong><br>Symbol: ≡<br>Meaning: Median plane symmetric to datum.<br>Zone: Two parallel planes symmetric about datum.<br><strong>5) RUNOUT（Require Datum Axis）</strong></li>
-<li><strong>Circular Runout —— 圆跳动</strong><br>Symbol: ↗<br>Meaning: Variation in one revolution at one cross-section.<br>Zone: Radial displacement at one section.</li>
-<li><strong>Total Runout —— 全跳动</strong><br>Symbol: ⌰<br>Meaning: Variation along entire surface in rotation.<br>Zone: Two concentric cylinders.</li>
-</ul>
-<h4 id="IMPORTANT-MODIFIERS（常用修饰符）"><a href="#IMPORTANT-MODIFIERS（常用修饰符）" class="headerlink" title="IMPORTANT MODIFIERS（常用修饰符）"></a>IMPORTANT MODIFIERS（常用修饰符）</h4><ul>
-<li><strong>MMC —— Maximum Material Condition</strong><br>Symbol: Ⓜ<br>Meaning: Largest size for external features, smallest for internal.</li>
-<li><strong>LMC —— Least Material Condition</strong><br>Symbol: Ⓛ<br>Meaning: Smallest size for external features, largest for internal.</li>
-<li><strong>RFS —— Regardless of Feature Size（默认，不写）</strong><br>Meaning: Tolerance same at any size.</li>
-<li><strong>Projected Tolerance Zone —— 延伸公差带</strong><br>Symbol: Ⓟ<br>Meaning: Zone extends away from feature (for pins&#x2F;studs).</li>
-<li><strong>Diameter Symbol —— 直径符号</strong><br>Symbol: ⌀<br>Meaning: Tolerance zone is cylindrical.</li>
-</ul>
-<h4 id="FEATURE-CONTROL-FRAME-FCF-FORMAT"><a href="#FEATURE-CONTROL-FRAME-FCF-FORMAT" class="headerlink" title="FEATURE CONTROL FRAME (FCF) FORMAT"></a>FEATURE CONTROL FRAME (FCF) FORMAT</h4><p><strong>Example:⊕ ⌀0.1 Ⓜ A B C</strong><br>1: Symbol (Position)<br>2: Tolerance value (diameter 0.1)<br>3: Modifier (MMC)<br>4–6: Datum references (A, B, C)</p>
-<h4 id="FUNDAMENTAL-GD-T-RULES（ASME-Y14-5）"><a href="#FUNDAMENTAL-GD-T-RULES（ASME-Y14-5）" class="headerlink" title="FUNDAMENTAL GD&amp;T RULES（ASME Y14.5）"></a>FUNDAMENTAL GD&amp;T RULES（ASME Y14.5）</h4><ol>
-<li>All dimensions must have a tolerance (except reference&#x2F;min&#x2F;max&#x2F;stock).</li>
-<li>Dimensions &amp; tolerances fully define each feature; no assumed measurements.</li>
-<li>Basic dimensions have no tolerance; they define true position&#x2F;angle.</li>
-<li>Datums are perfect; they are the origin for measurements.</li>
-<li>Form controls do not use datums; orientation&#x2F;location&#x2F;runout require datums.</li>
-<li>Position tolerance is usually cylindrical (use ⌀).</li>
-<li>Profile can control form, orientation, and location in one callout.</li>
-<li>MMC&#x2F;LMC only apply to features of size (holes, pins, slots).</li>
-</ol>
-<h4 id="QUICK-USE-GUIDE"><a href="#QUICK-USE-GUIDE" class="headerlink" title="QUICK USE GUIDE"></a>QUICK USE GUIDE</h4><ol>
-<li>Flatness: Gasket&#x2F;sealing surfaces.</li>
-<li>Straightness: Shafts, edges.</li>
-<li>Circularity: Bearing races, rings.</li>
-<li>Cylindricity: Pistons, hydraulic bores.</li>
-<li>Profile: Complex 3D shapes, molds.</li>
-<li>Parallelism: Guide rails, mounting surfaces.</li>
-<li>Perpendicularity: Holes normal to a plate.</li>
-<li>Angularity: 45° brackets, bevels.</li>
-<li>Position: Hole patterns, bolt circles (#1).</li>
-<li>Concentricity: Rotating shafts, pulleys.</li>
-<li>Symmetry: Slots, tabs, symmetrical parts.</li>
-<li>Runout: Wheels, gears, rotating components.</li>
-</ol>
-<h4 id="GD-T-Symbols-Chart"><a href="#GD-T-Symbols-Chart" class="headerlink" title="GD&amp;T Symbols Chart"></a>GD&amp;T Symbols Chart</h4><iframe
-  src="https://unisontek.com.tw/wp-content/uploads/2025/11/GDT-Basics-Wall-Chart.pdf"
-  width="100%"
-  height="1000px">
-</iframe>
-
-
-<iframe
-  src="https://2050755.hs-sites.com/hubfs/Charts/GD%26T_Reference_Chart.pdf?utm_source=email&utm_medium=email&utm_campaign=lead-magnet-funnel&utm_content=delivery-wall-chart-download&_hsmi=418664663&_hsenc=p2ANqtz--dmxAnabqlkzdta2iZlmlIPVEfR8Y0yIFoBmyfHJkQCNI4F96KzPODgIo1gHh4e0uY0RAncmVaRTFCwzQkEJULHU4Ckg&hsCtaAttrib=212470217330"
-  width="100%"
-  height="1000px">
-</iframe>
-
-
-<h5 id="References"><a href="#References" class="headerlink" title="References:"></a>References:</h5><ol>
-<li><span class="exturl" data-url="aHR0cHM6Ly93d3cuZ2RhbmR0YmFzaWNzLmNvbS9nZHQtYWR2aWNlLw==">GD&amp;T Training Blog<i class="fa fa-external-link-alt"></i></span></li>
-<li><span class="exturl" data-url="aHR0cHM6Ly93d3cuZ2RhbmR0YmFzaWNzLmNvbS9nZHQtc3ltYm9scy8=">GD&amp;T Symbols Reference Guide<i class="fa fa-external-link-alt"></i></span></li>
-</ol>
-]]></content>
-      <categories>
-        <category>Tech</category>
-      </categories>
-      <tags>
-        <tag>GD&amp;T</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>FCT治具机械结构与设计规范</title>
     <url>/2020/01/20/FCT%E6%B2%BB%E5%85%B7%E6%9C%BA%E6%A2%B0%E7%BB%93%E6%9E%84%E4%B8%8E%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83/</url>
     <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h2 id="FCT概述"><a href="#FCT概述" class="headerlink" title="FCT概述"></a>FCT概述</h2><p>&emsp;&emsp;功能测试 (FCT) 夹具是一种专用测试系统，旨在模拟实际工况，验证印刷电路板组件 (PCBA) 或成品电子产品的运行性能。与结构或元件级测试不同，FCT 评估产品是否按照预期设计运行。</p>
@@ -1285,6 +1207,84 @@ th {
       </tags>
   </entry>
   <entry>
+    <title>GD&amp;T Symbols and Guidelines Cheat Sheet</title>
+    <url>/2021/12/16/GD&amp;T%20Symbols%20and%20Guidelines%20Cheat%20Sheet/</url>
+    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h3 id="STANDARD-ASME-Y14-5-2018"><a href="#STANDARD-ASME-Y14-5-2018" class="headerlink" title="STANDARD: ASME Y14.5-2018"></a>STANDARD: ASME Y14.5-2018</h3><h4 id="GEOMETRIC-CHARACTERISTIC-SYMBOLS（14-Symbols）"><a href="#GEOMETRIC-CHARACTERISTIC-SYMBOLS（14-Symbols）" class="headerlink" title="GEOMETRIC CHARACTERISTIC SYMBOLS（14 Symbols）"></a>GEOMETRIC CHARACTERISTIC SYMBOLS（14 Symbols）</h4><p><strong>1) FORM（No Datum）</strong></p>
+<ul>
+<li><strong>Straightness —— 直线度</strong><br>Symbol: —<br>Meaning: Element lies between two parallel lines.<br>Zone: 2 parallel lines.</li>
+<li><strong>Flatness —— 平面度</strong><br>Symbol: ▭<br>Meaning: Surface between two parallel planes.<br>Zone: 2 parallel planes.</li>
+<li><strong>Circularity (Roundness) —— 圆度</strong><br>Symbol: ◯<br>Meaning: Cross-section between two concentric circles.<br>Zone: 2 concentric circles.</li>
+<li><strong>Cylindricity —— 圆柱度</strong><br>Symbol: ⌭<br>Meaning: Entire cylinder between two concentric cylinders.<br>Zone: 2 concentric cylinders.<br><strong>2) PROFILE（Datum optional）</strong></li>
+<li><strong>Profile of a Line —— 线轮廓度</strong><br>Symbol: ⌒<br>Meaning: Each line element within tolerance band.<br>Zone: Band along true profile.</li>
+<li><strong>Profile of a Surface —— 面轮廓度</strong><br>Symbol: ⌓<br>Meaning: Entire surface within tolerance band.<br>Zone: 3D band around true profile.<br><strong>3) ORIENTATION（Require Datum）</strong></li>
+<li><strong>Parallelism —— 平行度</strong><br>Symbol: ||<br>Meaning: Parallel to datum plane&#x2F;axis.<br>Zone: 2 parallel planes &#x2F; cylinder.</li>
+<li><strong>Perpendicularity —— 垂直度</strong><br>Symbol: ⊥<br>Meaning: 90° to datum plane&#x2F;axis.<br>Zone: 2 parallel planes &#x2F; cylinder.</li>
+<li><strong>Angularity —— 倾斜度</strong><br>Symbol: ∠<br>Meaning: At specified basic angle to datum.<br>Zone: 2 parallel planes at basic angle.<br><strong>4) LOCATION（Require Datum）</strong></li>
+<li><strong>Position —— 位置度（最常用）</strong><br>Symbol: ⊕<br>Meaning: Center&#x2F;axis location relative to datums.<br>Zone: Cylinder (usually ⌀tolerance).</li>
+<li><strong>Concentricity —— 同轴度</strong><br>Symbol: ◎<br>Meaning: Median points coaxial with datum axis.<br>Zone: Cylinder about datum axis.</li>
+<li><strong>Symmetry —— 对称度</strong><br>Symbol: ≡<br>Meaning: Median plane symmetric to datum.<br>Zone: Two parallel planes symmetric about datum.<br><strong>5) RUNOUT（Require Datum Axis）</strong></li>
+<li><strong>Circular Runout —— 圆跳动</strong><br>Symbol: ↗<br>Meaning: Variation in one revolution at one cross-section.<br>Zone: Radial displacement at one section.</li>
+<li><strong>Total Runout —— 全跳动</strong><br>Symbol: ⌰<br>Meaning: Variation along entire surface in rotation.<br>Zone: Two concentric cylinders.</li>
+</ul>
+<h4 id="IMPORTANT-MODIFIERS（常用修饰符）"><a href="#IMPORTANT-MODIFIERS（常用修饰符）" class="headerlink" title="IMPORTANT MODIFIERS（常用修饰符）"></a>IMPORTANT MODIFIERS（常用修饰符）</h4><ul>
+<li><strong>MMC —— Maximum Material Condition</strong><br>Symbol: Ⓜ<br>Meaning: Largest size for external features, smallest for internal.</li>
+<li><strong>LMC —— Least Material Condition</strong><br>Symbol: Ⓛ<br>Meaning: Smallest size for external features, largest for internal.</li>
+<li><strong>RFS —— Regardless of Feature Size（默认，不写）</strong><br>Meaning: Tolerance same at any size.</li>
+<li><strong>Projected Tolerance Zone —— 延伸公差带</strong><br>Symbol: Ⓟ<br>Meaning: Zone extends away from feature (for pins&#x2F;studs).</li>
+<li><strong>Diameter Symbol —— 直径符号</strong><br>Symbol: ⌀<br>Meaning: Tolerance zone is cylindrical.</li>
+</ul>
+<h4 id="FEATURE-CONTROL-FRAME-FCF-FORMAT"><a href="#FEATURE-CONTROL-FRAME-FCF-FORMAT" class="headerlink" title="FEATURE CONTROL FRAME (FCF) FORMAT"></a>FEATURE CONTROL FRAME (FCF) FORMAT</h4><p><strong>Example:⊕ ⌀0.1 Ⓜ A B C</strong><br>1: Symbol (Position)<br>2: Tolerance value (diameter 0.1)<br>3: Modifier (MMC)<br>4–6: Datum references (A, B, C)</p>
+<h4 id="FUNDAMENTAL-GD-T-RULES（ASME-Y14-5）"><a href="#FUNDAMENTAL-GD-T-RULES（ASME-Y14-5）" class="headerlink" title="FUNDAMENTAL GD&amp;T RULES（ASME Y14.5）"></a>FUNDAMENTAL GD&amp;T RULES（ASME Y14.5）</h4><ol>
+<li>All dimensions must have a tolerance (except reference&#x2F;min&#x2F;max&#x2F;stock).</li>
+<li>Dimensions &amp; tolerances fully define each feature; no assumed measurements.</li>
+<li>Basic dimensions have no tolerance; they define true position&#x2F;angle.</li>
+<li>Datums are perfect; they are the origin for measurements.</li>
+<li>Form controls do not use datums; orientation&#x2F;location&#x2F;runout require datums.</li>
+<li>Position tolerance is usually cylindrical (use ⌀).</li>
+<li>Profile can control form, orientation, and location in one callout.</li>
+<li>MMC&#x2F;LMC only apply to features of size (holes, pins, slots).</li>
+</ol>
+<h4 id="QUICK-USE-GUIDE"><a href="#QUICK-USE-GUIDE" class="headerlink" title="QUICK USE GUIDE"></a>QUICK USE GUIDE</h4><ol>
+<li>Flatness: Gasket&#x2F;sealing surfaces.</li>
+<li>Straightness: Shafts, edges.</li>
+<li>Circularity: Bearing races, rings.</li>
+<li>Cylindricity: Pistons, hydraulic bores.</li>
+<li>Profile: Complex 3D shapes, molds.</li>
+<li>Parallelism: Guide rails, mounting surfaces.</li>
+<li>Perpendicularity: Holes normal to a plate.</li>
+<li>Angularity: 45° brackets, bevels.</li>
+<li>Position: Hole patterns, bolt circles (#1).</li>
+<li>Concentricity: Rotating shafts, pulleys.</li>
+<li>Symmetry: Slots, tabs, symmetrical parts.</li>
+<li>Runout: Wheels, gears, rotating components.</li>
+</ol>
+<h4 id="GD-T-Symbols-Chart"><a href="#GD-T-Symbols-Chart" class="headerlink" title="GD&amp;T Symbols Chart"></a>GD&amp;T Symbols Chart</h4><iframe
+  src="https://unisontek.com.tw/wp-content/uploads/2025/11/GDT-Basics-Wall-Chart.pdf"
+  width="100%"
+  height="1000px">
+</iframe>
+
+
+<iframe
+  src="https://2050755.hs-sites.com/hubfs/Charts/GD%26T_Reference_Chart.pdf?utm_source=email&utm_medium=email&utm_campaign=lead-magnet-funnel&utm_content=delivery-wall-chart-download&_hsmi=418664663&_hsenc=p2ANqtz--dmxAnabqlkzdta2iZlmlIPVEfR8Y0yIFoBmyfHJkQCNI4F96KzPODgIo1gHh4e0uY0RAncmVaRTFCwzQkEJULHU4Ckg&hsCtaAttrib=212470217330"
+  width="100%"
+  height="1000px">
+</iframe>
+
+
+<h5 id="References"><a href="#References" class="headerlink" title="References:"></a>References:</h5><ol>
+<li><span class="exturl" data-url="aHR0cHM6Ly93d3cuZ2RhbmR0YmFzaWNzLmNvbS9nZHQtYWR2aWNlLw==">GD&amp;T Training Blog<i class="fa fa-external-link-alt"></i></span></li>
+<li><span class="exturl" data-url="aHR0cHM6Ly93d3cuZ2RhbmR0YmFzaWNzLmNvbS9nZHQtc3ltYm9scy8=">GD&amp;T Symbols Reference Guide<i class="fa fa-external-link-alt"></i></span></li>
+</ol>
+]]></content>
+      <categories>
+        <category>Tech</category>
+      </categories>
+      <tags>
+        <tag>GD&amp;T</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>GD&amp;T - Location_Position (1)</title>
     <url>/2026/09/10/GD-T-Location-Position-1/</url>
     <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h2 id="Location-Tolerance-of-Position"><a href="#Location-Tolerance-of-Position" class="headerlink" title="Location - Tolerance of Position"></a>Location - Tolerance of Position</h2><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/motorcycle-maintenance/Location-position.png"></p>
@@ -1330,74 +1330,6 @@ th {
         <tag>Location</tag>
         <tag>ASME Y14.5-2018</tag>
         <tag>GB/T 1182-2018</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>GRR</title>
-    <url>/2026/05/17/GRR/</url>
-    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h2 id="GRR（Gauge-Repeatability-Reproducibility）"><a href="#GRR（Gauge-Repeatability-Reproducibility）" class="headerlink" title="GRR（Gauge Repeatability &amp; Reproducibility）"></a>GRR（Gauge Repeatability &amp; Reproducibility）</h2><blockquote>
-<p>中文：量具重复性与再现性分析，属于 <strong>MSA（测量系统分析）</strong> 核心工具，用于评估测量系统本身的波动是否可接受。</p>
-</blockquote>
-<h3 id="核心含义"><a href="#核心含义" class="headerlink" title="核心含义"></a>核心含义</h3><ul>
-<li><p>G：Gauge（量具 &#x2F; 测量系统）</p>
-</li>
-<li><p>R：Repeatability（重复性，设备变异 EV）</p>
-<blockquote>
-<p>同一人、同一量具、同一零件，多次测量的一致性；反映<strong>设备本身稳定性</strong>。</p>
-</blockquote>
-</li>
-<li><p>R：Reproducibility（再现性，人员变异 AV）</p>
-<blockquote>
-<p>不同人、同一量具、同一零件，测量结果的一致性；反映<strong>人员操作差异</strong>。</p>
-</blockquote>
-</li>
-</ul>
-<h3 id="判定标准（GRR-，测量系统波动占总波动）"><a href="#判定标准（GRR-，测量系统波动占总波动）" class="headerlink" title="判定标准（GRR%，测量系统波动占总波动）"></a>判定标准（GRR%，测量系统波动占总波动）</h3><ol>
-<li><p>**&lt;10%**：合格，测量系统良好</p>
-</li>
-<li><p>**10%~30%**：条件接受（非关键特性可用）</p>
-</li>
-<li><p>**&gt;30%**：不合格，必须改善</p>
-</li>
-</ol>
-<h3 id="常用方法"><a href="#常用方法" class="headerlink" title="常用方法"></a>常用方法</h3><ol>
-<li><strong>均值极差法（Xbar-R）</strong>：10 零件 ×3 人 ×2–3 次，可拆分 EV&#x2F;AV，最常用。</li>
-</ol>
-<ul>
-<li>适用：10 零件、3 人、每人测 2~3 次</li>
-<li>优点：计算简单、客户 &#x2F; 审核最认可、Minitab 直接出结果</li>
-<li>用途：量产尺寸、关键尺寸、送检 MSA、客户审核、8D、制程验证</li>
-</ul>
-<ol start="2">
-<li><strong>方差分析法（ANOVA）</strong>：最精确，可分析交互作用，计算复杂。</li>
-</ol>
-<ul>
-<li>优点：精度最高，能算人员 &amp; 零件交互误差</li>
-<li>缺点：计算复杂，现场很少手工算</li>
-<li>适用：研发、实验室、高精度精密件、汽车主机厂严格项目</li>
-</ul>
-<ol start="3">
-<li><strong>极差法（快速 GRR）</strong>：2 人各测 1 次，快速粗评，不能拆分 EV&#x2F;AV。</li>
-</ol>
-<ul>
-<li>2 人各测 1 遍，最快出结果</li>
-<li>只粗判，不能用来正式交报告</li>
-<li>用途：现场快速点检量具准不准</li>
-</ul>
-<h3 id="关键指标"><a href="#关键指标" class="headerlink" title="关键指标"></a>关键指标</h3><ul>
-<li>GRR%（P&#x2F;TV）：测量系统波动 &#x2F; 总波动（越小越好）。</li>
-<li>P&#x2F;T：测量系统波动 &#x2F; 公差（越小越好）。</li>
-<li>NDC：可区分类别数，≥5可接受。</li>
-</ul>
-<h3 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h3><p>GRR 就是验证 “量具准不准、人测的一致不一致”，确保数据可信，再做 SPC &#x2F; 过程能力才有意义。</p>
-]]></content>
-      <categories>
-        <category>Tech</category>
-      </categories>
-      <tags>
-        <tag>GRR</tag>
-        <tag>均值——极差法</tag>
-        <tag>方差分析法</tag>
       </tags>
   </entry>
   <entry>
@@ -1554,6 +1486,74 @@ th {
         <tag>Location</tag>
         <tag>ASME Y14.5-2018</tag>
         <tag>GB/T 1182-2018</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>GRR</title>
+    <url>/2026/05/17/GRR/</url>
+    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h2 id="GRR（Gauge-Repeatability-Reproducibility）"><a href="#GRR（Gauge-Repeatability-Reproducibility）" class="headerlink" title="GRR（Gauge Repeatability &amp; Reproducibility）"></a>GRR（Gauge Repeatability &amp; Reproducibility）</h2><blockquote>
+<p>中文：量具重复性与再现性分析，属于 <strong>MSA（测量系统分析）</strong> 核心工具，用于评估测量系统本身的波动是否可接受。</p>
+</blockquote>
+<h3 id="核心含义"><a href="#核心含义" class="headerlink" title="核心含义"></a>核心含义</h3><ul>
+<li><p>G：Gauge（量具 &#x2F; 测量系统）</p>
+</li>
+<li><p>R：Repeatability（重复性，设备变异 EV）</p>
+<blockquote>
+<p>同一人、同一量具、同一零件，多次测量的一致性；反映<strong>设备本身稳定性</strong>。</p>
+</blockquote>
+</li>
+<li><p>R：Reproducibility（再现性，人员变异 AV）</p>
+<blockquote>
+<p>不同人、同一量具、同一零件，测量结果的一致性；反映<strong>人员操作差异</strong>。</p>
+</blockquote>
+</li>
+</ul>
+<h3 id="判定标准（GRR-，测量系统波动占总波动）"><a href="#判定标准（GRR-，测量系统波动占总波动）" class="headerlink" title="判定标准（GRR%，测量系统波动占总波动）"></a>判定标准（GRR%，测量系统波动占总波动）</h3><ol>
+<li><p>**&lt;10%**：合格，测量系统良好</p>
+</li>
+<li><p>**10%~30%**：条件接受（非关键特性可用）</p>
+</li>
+<li><p>**&gt;30%**：不合格，必须改善</p>
+</li>
+</ol>
+<h3 id="常用方法"><a href="#常用方法" class="headerlink" title="常用方法"></a>常用方法</h3><ol>
+<li><strong>均值极差法（Xbar-R）</strong>：10 零件 ×3 人 ×2–3 次，可拆分 EV&#x2F;AV，最常用。</li>
+</ol>
+<ul>
+<li>适用：10 零件、3 人、每人测 2~3 次</li>
+<li>优点：计算简单、客户 &#x2F; 审核最认可、Minitab 直接出结果</li>
+<li>用途：量产尺寸、关键尺寸、送检 MSA、客户审核、8D、制程验证</li>
+</ul>
+<ol start="2">
+<li><strong>方差分析法（ANOVA）</strong>：最精确，可分析交互作用，计算复杂。</li>
+</ol>
+<ul>
+<li>优点：精度最高，能算人员 &amp; 零件交互误差</li>
+<li>缺点：计算复杂，现场很少手工算</li>
+<li>适用：研发、实验室、高精度精密件、汽车主机厂严格项目</li>
+</ul>
+<ol start="3">
+<li><strong>极差法（快速 GRR）</strong>：2 人各测 1 次，快速粗评，不能拆分 EV&#x2F;AV。</li>
+</ol>
+<ul>
+<li>2 人各测 1 遍，最快出结果</li>
+<li>只粗判，不能用来正式交报告</li>
+<li>用途：现场快速点检量具准不准</li>
+</ul>
+<h3 id="关键指标"><a href="#关键指标" class="headerlink" title="关键指标"></a>关键指标</h3><ul>
+<li>GRR%（P&#x2F;TV）：测量系统波动 &#x2F; 总波动（越小越好）。</li>
+<li>P&#x2F;T：测量系统波动 &#x2F; 公差（越小越好）。</li>
+<li>NDC：可区分类别数，≥5可接受。</li>
+</ul>
+<h3 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h3><p>GRR 就是验证 “量具准不准、人测的一致不一致”，确保数据可信，再做 SPC &#x2F; 过程能力才有意义。</p>
+]]></content>
+      <categories>
+        <category>Tech</category>
+      </categories>
+      <tags>
+        <tag>GRR</tag>
+        <tag>均值——极差法</tag>
+        <tag>方差分析法</tag>
       </tags>
   </entry>
   <entry>
@@ -2269,6 +2269,62 @@ th {
       <tags>
         <tag>Solidworks</tag>
         <tag>参数</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Solidworks高效机械设计插件</title>
+    <url>/2026/05/28/Solidworks%E9%AB%98%E6%95%88%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E6%8F%92%E4%BB%B6/</url>
+    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h2 id="嘉立创ICAN工具箱"><a href="#嘉立创ICAN工具箱" class="headerlink" title="嘉立创ICAN工具箱"></a>嘉立创ICAN工具箱</h2><p><span class="exturl" data-url="aHR0cHM6Ly9pY2FuLmpsYy5jb20v">ICAN工具箱<i class="fa fa-external-link-alt"></i></span><br>description: 常用工程选型工具汇总，包括电机选型、负载计算与选型网站推荐</p>
+<h3 id="使用条件"><a href="#使用条件" class="headerlink" title="使用条件"></a>使用条件</h3><ul>
+<li>ICAN工具箱版本</li>
+<li>版本：V9.5.3</li>
+<li>发布日期：2026-05-07</li>
+<li>大小：69 Mb</li>
+<li>版本要求：Sw2016含以上</li>
+<li>支持系统：win7、win10、win11 64位</li>
+</ul>
+<h3 id="功能"><a href="#功能" class="headerlink" title="功能"></a>功能</h3><h4 id="自动打孔"><a href="#自动打孔" class="headerlink" title="自动打孔"></a>自动打孔</h4><blockquote>
+<p>提供5种打孔功能,打孔效率提升10倍!</p>
+</blockquote>
+<h4 id="配孔检查"><a href="#配孔检查" class="headerlink" title="配孔检查"></a>配孔检查</h4><blockquote>
+<p>一键检查漏配孔、偏孔、孔规格不匹配问题!</p>
+</blockquote>
+<h4 id="自动装配螺丝"><a href="#自动装配螺丝" class="headerlink" title="自动装配螺丝"></a>自动装配螺丝</h4><blockquote>
+<p>快速装配常见紧固件,自动识别规格!</p>
+</blockquote>
+<h4 id="自动出图"><a href="#自动出图" class="headerlink" title="自动出图"></a>自动出图</h4><blockquote>
+<p>一键出三视图,自动标注线形尺寸、尺寸链、对板块类效果特别好</p>
+</blockquote>
+<h4 id="超级BOM"><a href="#超级BOM" class="headerlink" title="超级BOM"></a>超级BOM</h4><blockquote>
+<p>常规BOM、层级BOM,多样化物料统计方式!便捷修改物料数据,非常强大!</p>
+</blockquote>
+<h4 id="快速特征"><a href="#快速特征" class="headerlink" title="快速特征"></a>快速特征</h4><blockquote>
+<p>一键绘制卡黄槽、退刀槽、清角、圆柱面打孔等复杂特征。</p>
+</blockquote>
+<h4 id="批量大师"><a href="#批量大师" class="headerlink" title="批量大师"></a>批量大师</h4><blockquote>
+<p>批量带图改名、转格式、修改属性、图号分离、打印、替换图框、CAD合并等。</p>
+</blockquote>
+<h4 id="查重大师"><a href="#查重大师" class="headerlink" title="查重大师"></a>查重大师</h4><blockquote>
+<p>一键找出特征相同的零件,文件名却不相同的零件,并一键替换!</p>
+</blockquote>
+<h4 id="高效设计库"><a href="#高效设计库" class="headerlink" title="高效设计库"></a>高效设计库</h4><blockquote>
+<p>将常用标准件放入设计库中,下次调用插入装配体时,自动断开链接。</p>
+</blockquote>
+<h3 id="使用说明"><a href="#使用说明" class="headerlink" title="使用说明"></a>使用说明</h3><h4 id="Ican工具箱使用教程"><a href="#Ican工具箱使用教程" class="headerlink" title="Ican工具箱使用教程"></a>Ican工具箱使用教程</h4><p><span class="exturl" data-url="aHR0cHM6Ly93d3cuamxjLWpkZ2YuY29tL2ljYW5oZWxwL0pER0YwMDAwMDEwOC81NjEzNA==">文字版<i class="fa fa-external-link-alt"></i></span></p>
+<h4 id="操作视频"><a href="#操作视频" class="headerlink" title="操作视频"></a>操作视频</h4><video controls preload="auto" width="100%" height="auto">
+  <source src="https://attachment.forface3d.com/forfaceModelResource/builder/20250915/1967497037563985920.mp4?fileAccessId=8655838053876424704&fType=mp4" type="video/mp4">
+  您的浏览器不支持HTML5视频播放，请升级浏览器。
+</video>
+
+<h2 id="嘉立创FA插件"><a href="#嘉立创FA插件" class="headerlink" title="嘉立创FA插件"></a>嘉立创FA插件</h2><p>插件介绍<br>  嘉立创 FA 选型插件是一款专为机械工程师打造的免费 SolidWorks 选型工具，致力于提供高效便捷的设计选型支持。插件内置海量 3D 零部件标准模型，搭载动态参数化驱动功能，可灵活调整模型尺寸，同时支持模型预览、本地保存，还能一键将选中模型插入当前装配体，大幅简化设计流程、提升选型效率。</p>
+<p><span class="exturl" data-url="aHR0cHM6Ly93d3cuamxjLWpkZ2YuY29tL2RvY3VtZW50L2RldGFpbC81NDE0MzM0ODE5NTc5NTc2MzU=">FA插件使用教程<i class="fa fa-external-link-alt"></i></span></p>
+]]></content>
+      <categories>
+        <category>工具</category>
+      </categories>
+      <tags>
+        <tag>Solidworks</tag>
+        <tag>插件</tag>
       </tags>
   </entry>
   <entry>
@@ -3220,62 +3276,6 @@ th {
         <tag>效率</tag>
         <tag>工具</tag>
         <tag>Windows</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Solidworks高效机械设计插件</title>
-    <url>/2026/05/28/Solidworks%E9%AB%98%E6%95%88%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E6%8F%92%E4%BB%B6/</url>
-    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h2 id="嘉立创ICAN工具箱"><a href="#嘉立创ICAN工具箱" class="headerlink" title="嘉立创ICAN工具箱"></a>嘉立创ICAN工具箱</h2><p><span class="exturl" data-url="aHR0cHM6Ly9pY2FuLmpsYy5jb20v">ICAN工具箱<i class="fa fa-external-link-alt"></i></span><br>description: 常用工程选型工具汇总，包括电机选型、负载计算与选型网站推荐</p>
-<h3 id="使用条件"><a href="#使用条件" class="headerlink" title="使用条件"></a>使用条件</h3><ul>
-<li>ICAN工具箱版本</li>
-<li>版本：V9.5.3</li>
-<li>发布日期：2026-05-07</li>
-<li>大小：69 Mb</li>
-<li>版本要求：Sw2016含以上</li>
-<li>支持系统：win7、win10、win11 64位</li>
-</ul>
-<h3 id="功能"><a href="#功能" class="headerlink" title="功能"></a>功能</h3><h4 id="自动打孔"><a href="#自动打孔" class="headerlink" title="自动打孔"></a>自动打孔</h4><blockquote>
-<p>提供5种打孔功能,打孔效率提升10倍!</p>
-</blockquote>
-<h4 id="配孔检查"><a href="#配孔检查" class="headerlink" title="配孔检查"></a>配孔检查</h4><blockquote>
-<p>一键检查漏配孔、偏孔、孔规格不匹配问题!</p>
-</blockquote>
-<h4 id="自动装配螺丝"><a href="#自动装配螺丝" class="headerlink" title="自动装配螺丝"></a>自动装配螺丝</h4><blockquote>
-<p>快速装配常见紧固件,自动识别规格!</p>
-</blockquote>
-<h4 id="自动出图"><a href="#自动出图" class="headerlink" title="自动出图"></a>自动出图</h4><blockquote>
-<p>一键出三视图,自动标注线形尺寸、尺寸链、对板块类效果特别好</p>
-</blockquote>
-<h4 id="超级BOM"><a href="#超级BOM" class="headerlink" title="超级BOM"></a>超级BOM</h4><blockquote>
-<p>常规BOM、层级BOM,多样化物料统计方式!便捷修改物料数据,非常强大!</p>
-</blockquote>
-<h4 id="快速特征"><a href="#快速特征" class="headerlink" title="快速特征"></a>快速特征</h4><blockquote>
-<p>一键绘制卡黄槽、退刀槽、清角、圆柱面打孔等复杂特征。</p>
-</blockquote>
-<h4 id="批量大师"><a href="#批量大师" class="headerlink" title="批量大师"></a>批量大师</h4><blockquote>
-<p>批量带图改名、转格式、修改属性、图号分离、打印、替换图框、CAD合并等。</p>
-</blockquote>
-<h4 id="查重大师"><a href="#查重大师" class="headerlink" title="查重大师"></a>查重大师</h4><blockquote>
-<p>一键找出特征相同的零件,文件名却不相同的零件,并一键替换!</p>
-</blockquote>
-<h4 id="高效设计库"><a href="#高效设计库" class="headerlink" title="高效设计库"></a>高效设计库</h4><blockquote>
-<p>将常用标准件放入设计库中,下次调用插入装配体时,自动断开链接。</p>
-</blockquote>
-<h3 id="使用说明"><a href="#使用说明" class="headerlink" title="使用说明"></a>使用说明</h3><h4 id="Ican工具箱使用教程"><a href="#Ican工具箱使用教程" class="headerlink" title="Ican工具箱使用教程"></a>Ican工具箱使用教程</h4><p><span class="exturl" data-url="aHR0cHM6Ly93d3cuamxjLWpkZ2YuY29tL2ljYW5oZWxwL0pER0YwMDAwMDEwOC81NjEzNA==">文字版<i class="fa fa-external-link-alt"></i></span></p>
-<h4 id="操作视频"><a href="#操作视频" class="headerlink" title="操作视频"></a>操作视频</h4><video controls preload="auto" width="100%" height="auto">
-  <source src="https://attachment.forface3d.com/forfaceModelResource/builder/20250915/1967497037563985920.mp4?fileAccessId=8655838053876424704&fType=mp4" type="video/mp4">
-  您的浏览器不支持HTML5视频播放，请升级浏览器。
-</video>
-
-<h2 id="嘉立创FA插件"><a href="#嘉立创FA插件" class="headerlink" title="嘉立创FA插件"></a>嘉立创FA插件</h2><p>插件介绍<br>  嘉立创 FA 选型插件是一款专为机械工程师打造的免费 SolidWorks 选型工具，致力于提供高效便捷的设计选型支持。插件内置海量 3D 零部件标准模型，搭载动态参数化驱动功能，可灵活调整模型尺寸，同时支持模型预览、本地保存，还能一键将选中模型插入当前装配体，大幅简化设计流程、提升选型效率。</p>
-<p><span class="exturl" data-url="aHR0cHM6Ly93d3cuamxjLWpkZ2YuY29tL2RvY3VtZW50L2RldGFpbC81NDE0MzM0ODE5NTc5NTc2MzU=">FA插件使用教程<i class="fa fa-external-link-alt"></i></span></p>
-]]></content>
-      <categories>
-        <category>工具</category>
-      </categories>
-      <tags>
-        <tag>Solidworks</tag>
-        <tag>插件</tag>
       </tags>
   </entry>
   <entry>
@@ -5288,7 +5288,10 @@ th {
     <title>查询电脑电池使用寿命</title>
     <url>/2026/12/13/%E6%9F%A5%E8%AF%A2%E7%94%B5%E8%84%91%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E5%AF%BF%E5%91%BD/</url>
     <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><h2 id="契机"><a href="#契机" class="headerlink" title="契机"></a>契机</h2><p>2016年当年小米出的第一款笔记本，当时是极具性价比，所以就入手了，距离现在已经有10年了，中间有把机械硬盘换成了SSD，今天笔记本电池的续航能力已经基本没有了，目前除了续航，各方面还是不错的，所以要自己手动更换电池。</p>
-<h2 id="报告解读"><a href="#报告解读" class="headerlink" title="报告解读"></a>报告解读</h2><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E5%B0%8F%E7%B1%B3%E7%AC%94%E8%AE%B0%E6%9C%ACAir%2013.3%20battery%20report.png"></p>
+<h2 id="报告解读"><a href="#报告解读" class="headerlink" title="报告解读"></a>报告解读</h2><p>Win+R打开PowerShell，输入命令</p>
+<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="title">powercfg</span> /batteryre<span class="keyword">port</span></span><br><span class="line">电池使用时间报告已保存到文件路径 <span class="type">C</span>:\<span class="type">Users</span>\<span class="type">Hunphy</span>\battery-re<span class="keyword">port</span>.html。</span><br></pre></td></tr></table></figure>
+
+<p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E5%B0%8F%E7%B1%B3%E7%AC%94%E8%AE%B0%E6%9C%ACAir%2013.3%20battery%20report.png"></p>
 <h2 id="方法"><a href="#方法" class="headerlink" title="方法"></a>方法</h2><p>结合AI的推测，实际拆机查看电池型号，购买电池。</p>
 <h3 id="AI给出的电脑型号："><a href="#AI给出的电脑型号：" class="headerlink" title="AI给出的电脑型号："></a>AI给出的电脑型号：</h3><ul>
 <li>笔记本型号：小米笔记本 Air 13.3 (2016款)，</li>
@@ -5452,6 +5455,108 @@ th {
       <tags>
         <tag>E-cigarette</tag>
         <tag>标准</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>电机（02）：减速器</title>
+    <url>/2026/08/25/%E7%94%B5%E6%9C%BA%EF%BC%8802%EF%BC%89%EF%BC%9A%E5%87%8F%E9%80%9F%E5%99%A8/</url>
+    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><blockquote>
+<p>在现代机械工程与机器人领域，常见的减速器类型主要有以下 6 大类：</p>
+</blockquote>
+<h3 id="1-谐波减速器（Harmonic-Drive）"><a href="#1-谐波减速器（Harmonic-Drive）" class="headerlink" title="1. 谐波减速器（Harmonic Drive）"></a>1. 谐波减速器（Harmonic Drive）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E8%B0%90%E6%B3%A2.jpg"></p>
+<ul>
+<li><strong>结构组成</strong>：柔轮（Flexspline）、刚轮（Circular Spline）、波发生器（Wave Generator）。</li>
+<li><strong>工作原理</strong>：依靠波发生器使柔轮产生受控弹性变形，与刚轮的内齿形成错齿啮合，实现大减速比传动。</li>
+<li><strong>核心优势</strong>：零&#x2F;近零背隙（&lt; 1 arcmin）、体积小、重量轻、中空过线、单级减速比大（30:1 ~ 160:1）。</li>
+<li><strong>主要缺点</strong>：柔轮易金属疲劳、扭转刚度较低、冲击承载能力有限。</li>
+<li><strong>典型应用</strong>：人形机器人（肩&#x2F;肘&#x2F;手腕关节）、工业协作机械臂、航天抓取机构。</li>
+</ul>
+<hr>
+<h3 id="2-RV-减速器（RotVector-Reducer）"><a href="#2-RV-减速器（RotVector-Reducer）" class="headerlink" title="2. RV 减速器（RotVector Reducer）"></a>2. RV 减速器（RotVector Reducer）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/RV.png"></p>
+<ul>
+<li><strong>结构组成</strong>：由第一级行星齿轮传动和第二级摆线针轮传动组合而成。</li>
+<li><strong>核心优势</strong>：超高刚度、极强抗冲击能力、承载能力大、高精度与长寿命。</li>
+<li><strong>主要缺点</strong>：结构复杂、零件加工精度要求极高、重量较大、成本高。</li>
+<li><strong>典型应用</strong>：多关节工业机器人（底座&#x2F;大臂&#x2F;小臂等重载关节）、数控机床高精度转台。</li>
+</ul>
+<hr>
+<h3 id="3-行星齿轮减速器（Planetary-Gearbox）"><a href="#3-行星齿轮减速器（Planetary-Gearbox）" class="headerlink" title="3. 行星齿轮减速器（Planetary Gearbox）"></a>3. 行星齿轮减速器（Planetary Gearbox）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E8%A1%8C%E6%98%9F.jpg"></p>
+<ul>
+<li><strong>结构组成</strong>：太阳轮（Sun Gear）、行星齿轮（Planetary Gears）、内齿圈（Ring Gear）、行星架（Carrier）。</li>
+<li><strong>核心优势</strong>：传动效率极高（&gt; 95%）、功率密度高、结构对称受力均衡、适宜高频正反转。</li>
+<li><strong>主要缺点</strong>：存在一定背隙（常规 3 ~ 8 arcmin，高精度可达 1 ~ 3 arcmin），若追求极高精度需精配。</li>
+<li><strong>典型应用</strong>：四足&#x2F;腿足机器人（准直驱关节 QDD）、CNC 进给轴、AGV 驱动轮、自动化生产线。</li>
+</ul>
+<hr>
+<h3 id="4-摆线针轮减速器（Cycloidal-Reducer）"><a href="#4-摆线针轮减速器（Cycloidal-Reducer）" class="headerlink" title="4. 摆线针轮减速器（Cycloidal Reducer）"></a>4. 摆线针轮减速器（Cycloidal Reducer）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E6%91%86%E7%BA%BF%E9%92%88%E8%BD%AE%E5%87%8F%E9%80%9F%E5%99%A8%EF%BC%88Cycloidal%20Reducer%EF%BC%891.jpg"></p>
+<ul>
+<li><strong>结构组成</strong>：针齿壳、摆线轮、偏心套及销轴。</li>
+<li><strong>核心优势</strong>：多齿同时啮合，抗过载与冲击能力强，结构紧凑，减速比大。</li>
+<li><strong>主要缺点</strong>：装配与对中要求高、高速时振动较明显。</li>
+<li><strong>典型应用</strong>：轻载工业机器人关节、起重运输机械、精密阀门控制。</li>
+</ul>
+<hr>
+<h3 id="5-斜齿轮-平行轴齿轮减速器（Helical-Gearbox）"><a href="#5-斜齿轮-平行轴齿轮减速器（Helical-Gearbox）" class="headerlink" title="5. 斜齿轮 &#x2F; 平行轴齿轮减速器（Helical Gearbox）"></a>5. 斜齿轮 &#x2F; 平行轴齿轮减速器（Helical Gearbox）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/Helical%20Gearbox.png"></p>
+<ul>
+<li><strong>结构组成</strong>：采用倾斜齿线的渐开线齿轮咬合。</li>
+<li><strong>核心优势</strong>：重合度高、传动平稳、噪音低、承载力大、技术极其成熟。</li>
+<li><strong>主要缺点</strong>：轴向尺寸相对较大，存在轴向力（需搭配推力轴承）。</li>
+<li><strong>典型应用</strong>：通用工业自动化设备、工厂输送带、重型机械传动。</li>
+</ul>
+<hr>
+<h3 id="6-蜗轮蜗杆减速器（Worm-Gearbox）"><a href="#6-蜗轮蜗杆减速器（Worm-Gearbox）" class="headerlink" title="6. 蜗轮蜗杆减速器（Worm Gearbox）"></a>6. 蜗轮蜗杆减速器（Worm Gearbox）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E8%9C%97%E8%BD%AE%E8%9C%97%E6%9D%86.png"></p>
+<ul>
+<li><strong>结构组成</strong>：交错轴排列的蜗杆与蜗轮。</li>
+<li><strong>核心优势</strong>：结构紧凑、具有反向自锁特性（大传动比下）、运行平顺静音、成本低。</li>
+<li><strong>主要缺点</strong>：滑动摩擦大，传动效率低（通常仅 50% ~ 70%），发热量大。</li>
+<li><strong>典型应用</strong>：升降机、卷扬机、车库门控系统、低成本传动机构。</li>
+</ul>
+<hr>
+<h3 id="💡-核心减速器性能速查表"><a href="#💡-核心减速器性能速查表" class="headerlink" title="💡 核心减速器性能速查表"></a>💡 核心减速器性能速查表</h3><table>
+<thead>
+<tr>
+<th align="left">减速器类型</th>
+<th align="left">回程间隙 (Backlash)</th>
+<th align="left">传动效率</th>
+<th align="left">扭矩密度 &#x2F; 刚性</th>
+<th align="left">核心适用场景</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>谐波减速器</strong></td>
+<td align="left">极低（&lt; 1 arcmin）</td>
+<td align="left">中等（70% ~ 85%）</td>
+<td align="left">扭矩密度极高 &#x2F; 刚度一般</td>
+<td align="left">轻量化机器人关节、协作臂</td>
+</tr>
+<tr>
+<td align="left"><strong>RV 减速器</strong></td>
+<td align="left">极低（&lt; 1 arcmin）</td>
+<td align="left">高（85% ~ 90%）</td>
+<td align="left">刚性与抗冲击力极高</td>
+<td align="left">工业机器人重载关节</td>
+</tr>
+<tr>
+<td align="left"><strong>行星减速器</strong></td>
+<td align="left">低 ~ 中（1 ~ 8 arcmin）</td>
+<td align="left">极高（90% ~ 98%）</td>
+<td align="left">刚度高 &#x2F; 响应极快</td>
+<td align="left">足式机器人、伺服自动化</td>
+</tr>
+<tr>
+<td align="left"><strong>斜齿轮减速器</strong></td>
+<td align="left">较大（&gt; 10 arcmin）</td>
+<td align="left">极高（&gt; 95%）</td>
+<td align="left">适合连续大功率</td>
+<td align="left">工厂通用传动、重型机械</td>
+</tr>
+</tbody></table>
+]]></content>
+      <categories>
+        <category>Tech</category>
+      </categories>
+      <tags>
+        <tag>减速器</tag>
       </tags>
   </entry>
   <entry>
@@ -5681,108 +5786,6 @@ th {
         <tag>Me Tools</tag>
         <tag>ISO 286 - 1/ 286 - 2</tag>
         <tag>GB/T 1800.1 / GB/T 1800.2</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>电机（02）：减速器</title>
-    <url>/2026/08/25/%E7%94%B5%E6%9C%BA%EF%BC%8802%EF%BC%89%EF%BC%9A%E5%87%8F%E9%80%9F%E5%99%A8/</url>
-    <content><![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><blockquote>
-<p>在现代机械工程与机器人领域，常见的减速器类型主要有以下 6 大类：</p>
-</blockquote>
-<h3 id="1-谐波减速器（Harmonic-Drive）"><a href="#1-谐波减速器（Harmonic-Drive）" class="headerlink" title="1. 谐波减速器（Harmonic Drive）"></a>1. 谐波减速器（Harmonic Drive）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E8%B0%90%E6%B3%A2.jpg"></p>
-<ul>
-<li><strong>结构组成</strong>：柔轮（Flexspline）、刚轮（Circular Spline）、波发生器（Wave Generator）。</li>
-<li><strong>工作原理</strong>：依靠波发生器使柔轮产生受控弹性变形，与刚轮的内齿形成错齿啮合，实现大减速比传动。</li>
-<li><strong>核心优势</strong>：零&#x2F;近零背隙（&lt; 1 arcmin）、体积小、重量轻、中空过线、单级减速比大（30:1 ~ 160:1）。</li>
-<li><strong>主要缺点</strong>：柔轮易金属疲劳、扭转刚度较低、冲击承载能力有限。</li>
-<li><strong>典型应用</strong>：人形机器人（肩&#x2F;肘&#x2F;手腕关节）、工业协作机械臂、航天抓取机构。</li>
-</ul>
-<hr>
-<h3 id="2-RV-减速器（RotVector-Reducer）"><a href="#2-RV-减速器（RotVector-Reducer）" class="headerlink" title="2. RV 减速器（RotVector Reducer）"></a>2. RV 减速器（RotVector Reducer）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/RV.png"></p>
-<ul>
-<li><strong>结构组成</strong>：由第一级行星齿轮传动和第二级摆线针轮传动组合而成。</li>
-<li><strong>核心优势</strong>：超高刚度、极强抗冲击能力、承载能力大、高精度与长寿命。</li>
-<li><strong>主要缺点</strong>：结构复杂、零件加工精度要求极高、重量较大、成本高。</li>
-<li><strong>典型应用</strong>：多关节工业机器人（底座&#x2F;大臂&#x2F;小臂等重载关节）、数控机床高精度转台。</li>
-</ul>
-<hr>
-<h3 id="3-行星齿轮减速器（Planetary-Gearbox）"><a href="#3-行星齿轮减速器（Planetary-Gearbox）" class="headerlink" title="3. 行星齿轮减速器（Planetary Gearbox）"></a>3. 行星齿轮减速器（Planetary Gearbox）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E8%A1%8C%E6%98%9F.jpg"></p>
-<ul>
-<li><strong>结构组成</strong>：太阳轮（Sun Gear）、行星齿轮（Planetary Gears）、内齿圈（Ring Gear）、行星架（Carrier）。</li>
-<li><strong>核心优势</strong>：传动效率极高（&gt; 95%）、功率密度高、结构对称受力均衡、适宜高频正反转。</li>
-<li><strong>主要缺点</strong>：存在一定背隙（常规 3 ~ 8 arcmin，高精度可达 1 ~ 3 arcmin），若追求极高精度需精配。</li>
-<li><strong>典型应用</strong>：四足&#x2F;腿足机器人（准直驱关节 QDD）、CNC 进给轴、AGV 驱动轮、自动化生产线。</li>
-</ul>
-<hr>
-<h3 id="4-摆线针轮减速器（Cycloidal-Reducer）"><a href="#4-摆线针轮减速器（Cycloidal-Reducer）" class="headerlink" title="4. 摆线针轮减速器（Cycloidal Reducer）"></a>4. 摆线针轮减速器（Cycloidal Reducer）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E6%91%86%E7%BA%BF%E9%92%88%E8%BD%AE%E5%87%8F%E9%80%9F%E5%99%A8%EF%BC%88Cycloidal%20Reducer%EF%BC%891.jpg"></p>
-<ul>
-<li><strong>结构组成</strong>：针齿壳、摆线轮、偏心套及销轴。</li>
-<li><strong>核心优势</strong>：多齿同时啮合，抗过载与冲击能力强，结构紧凑，减速比大。</li>
-<li><strong>主要缺点</strong>：装配与对中要求高、高速时振动较明显。</li>
-<li><strong>典型应用</strong>：轻载工业机器人关节、起重运输机械、精密阀门控制。</li>
-</ul>
-<hr>
-<h3 id="5-斜齿轮-平行轴齿轮减速器（Helical-Gearbox）"><a href="#5-斜齿轮-平行轴齿轮减速器（Helical-Gearbox）" class="headerlink" title="5. 斜齿轮 &#x2F; 平行轴齿轮减速器（Helical Gearbox）"></a>5. 斜齿轮 &#x2F; 平行轴齿轮减速器（Helical Gearbox）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/Helical%20Gearbox.png"></p>
-<ul>
-<li><strong>结构组成</strong>：采用倾斜齿线的渐开线齿轮咬合。</li>
-<li><strong>核心优势</strong>：重合度高、传动平稳、噪音低、承载力大、技术极其成熟。</li>
-<li><strong>主要缺点</strong>：轴向尺寸相对较大，存在轴向力（需搭配推力轴承）。</li>
-<li><strong>典型应用</strong>：通用工业自动化设备、工厂输送带、重型机械传动。</li>
-</ul>
-<hr>
-<h3 id="6-蜗轮蜗杆减速器（Worm-Gearbox）"><a href="#6-蜗轮蜗杆减速器（Worm-Gearbox）" class="headerlink" title="6. 蜗轮蜗杆减速器（Worm Gearbox）"></a>6. 蜗轮蜗杆减速器（Worm Gearbox）</h3><p><img src="https://cdn.jsdelivr.net/gh/Burro-CMD/burro-imgbed/images/blog/%E8%9C%97%E8%BD%AE%E8%9C%97%E6%9D%86.png"></p>
-<ul>
-<li><strong>结构组成</strong>：交错轴排列的蜗杆与蜗轮。</li>
-<li><strong>核心优势</strong>：结构紧凑、具有反向自锁特性（大传动比下）、运行平顺静音、成本低。</li>
-<li><strong>主要缺点</strong>：滑动摩擦大，传动效率低（通常仅 50% ~ 70%），发热量大。</li>
-<li><strong>典型应用</strong>：升降机、卷扬机、车库门控系统、低成本传动机构。</li>
-</ul>
-<hr>
-<h3 id="💡-核心减速器性能速查表"><a href="#💡-核心减速器性能速查表" class="headerlink" title="💡 核心减速器性能速查表"></a>💡 核心减速器性能速查表</h3><table>
-<thead>
-<tr>
-<th align="left">减速器类型</th>
-<th align="left">回程间隙 (Backlash)</th>
-<th align="left">传动效率</th>
-<th align="left">扭矩密度 &#x2F; 刚性</th>
-<th align="left">核心适用场景</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong>谐波减速器</strong></td>
-<td align="left">极低（&lt; 1 arcmin）</td>
-<td align="left">中等（70% ~ 85%）</td>
-<td align="left">扭矩密度极高 &#x2F; 刚度一般</td>
-<td align="left">轻量化机器人关节、协作臂</td>
-</tr>
-<tr>
-<td align="left"><strong>RV 减速器</strong></td>
-<td align="left">极低（&lt; 1 arcmin）</td>
-<td align="left">高（85% ~ 90%）</td>
-<td align="left">刚性与抗冲击力极高</td>
-<td align="left">工业机器人重载关节</td>
-</tr>
-<tr>
-<td align="left"><strong>行星减速器</strong></td>
-<td align="left">低 ~ 中（1 ~ 8 arcmin）</td>
-<td align="left">极高（90% ~ 98%）</td>
-<td align="left">刚度高 &#x2F; 响应极快</td>
-<td align="left">足式机器人、伺服自动化</td>
-</tr>
-<tr>
-<td align="left"><strong>斜齿轮减速器</strong></td>
-<td align="left">较大（&gt; 10 arcmin）</td>
-<td align="left">极高（&gt; 95%）</td>
-<td align="left">适合连续大功率</td>
-<td align="left">工厂通用传动、重型机械</td>
-</tr>
-</tbody></table>
-]]></content>
-      <categories>
-        <category>Tech</category>
-      </categories>
-      <tags>
-        <tag>减速器</tag>
       </tags>
   </entry>
   <entry>
